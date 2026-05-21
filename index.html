@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andy Kenmegne — Développeur</title>
+  <meta name="description" content="Portfolio d'Andy Kenmegne, développeur web et mobile. Alternance Bac+5 disponible dès août 2026.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────── -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="#hero">Andy Kenmegne</a>
+    <ul class="nav-links">
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#experience">Parcours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── HERO ────────────────────────────────────────────── -->
+<div class="container">
+  <section id="hero">
+    <div class="hero-grid">
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal">
+          <span class="dot-live"></span>
+          Disponible — Alternance Bac+5 dès août 2026
+        </div>
+
+        <h1 class="hero-title reveal">
+          Développeur web<br>&amp; mobile,<br><em>curieux du produit.</em>
+        </h1>
+
+        <p class="hero-body reveal">
+          Je construis des applications web et mobiles — du backend à l'interface.
+          J'ai un intérêt particulier pour les interfaces claires et les détails qui font
+          la différence. Actuellement en école d'ingénieurs à Limoges, je cherche
+          une alternance de 24 mois.
+        </p>
+
+        <div class="hero-row reveal">
+          <a href="mailto:kenmegna@3il.fr" class="btn btn-dark">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            kenmegna@3il.fr
+          </a>
+          <a href="https://linkedin.com/in/andy-kenmegne-899923340" target="_blank" rel="noopener" class="btn btn-ghost">
+            LinkedIn
+          </a>
+          <span class="hero-meta">Limoges · 07 53 49 03 51</span>
+        </div>
+      </div>
+
+      <div class="hero-photo-col reveal">
+        <img
+          data-img="photo"
+          alt="Andy Kenmegne"
+          class="hero-photo"
+          width="188"
+          height="230"
+        >
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ── SKILLS ──────────────────────────────────────────── -->
+<div class="container">
+  <section id="skills">
+    <p class="sec-label">Compétences</p>
+    <div class="skills-layout">
+
+      <div class="skills-aside reveal">
+        <h2>Ce avec quoi je travaille</h2>
+        <p>Je monte en compétences rapidement sur de nouveaux outils. Je m'intéresse autant au frontend qu'au backend, avec une vraie curiosité pour le mobile depuis KMoo.</p>
+      </div>
+
+      <div class="skills-groups">
+        <div class="reveal">
+          <div class="skill-group-title">Frontend</div>
+          <div class="skill-chips">
+            <span class="chip primary">React</span>
+            <span class="chip primary">JavaScript</span>
+            <span class="chip">HTML / CSS</span>
+            <span class="chip">Angular</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">jQuery</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="skill-group-title">Mobile</div>
+          <div class="skill-chips">
+            <span class="chip primary">Flutter</span>
+            <span class="chip primary">Dart</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="skill-group-title">Backend &amp; BDD</div>
+          <div class="skill-chips">
+            <span class="chip">PHP</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Java</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Python</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Supabase</span>
+            <span class="chip">Firebase</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="skill-group-title">Outils</div>
+          <div class="skill-chips">
+            <span class="chip">Git / GitHub</span>
+            <span class="chip">Docker</span>
+            <span class="chip">Grafana</span>
+            <span class="chip">GitHub Copilot</span>
+            <span class="chip">Kubernetes</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ── PROJECTS ─────────────────────────────────────────── -->
+<div class="container">
+  <section id="projects">
+    <p class="sec-label">Projets</p>
+    <div class="projects-list">
+
+      <!-- 01 KMoo -->
+      <div class="project-item reveal">
+        <div>
+          <div class="project-num">01</div>
+          <div class="project-name">KMoo</div>
+
+          <div class="proj-screens kmoo-screens">
+            <div class="phone-frame">
+              <img data-img="kmoo1" alt="KMoo — Découverte" loading="lazy">
+            </div>
+            <div class="phone-frame">
+              <img data-img="kmoo2" alt="KMoo — Profil" loading="lazy">
+            </div>
+            <div class="phone-frame phone-frame--back">
+              <img data-img="kmoo3" alt="KMoo — Messagerie" loading="lazy">
+            </div>
+          </div>
+
+          <p class="project-desc">
+            Application mobile de réseau social construite pour apprendre Flutter et tester la gestion d'état en temps réel.
+            Elle inclut une messagerie instantanée, un fil d'actualité et un système de communautés.
+          </p>
+          <p class="project-learnings">
+            Le plus difficile : synchroniser les données en temps réel avec Supabase tout en gardant l'UI réactive.
+            J'ai appris à structurer les composants Flutter de façon plus modulaire qu'au départ.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Flutter</span>
+            <span class="stack-tag">Dart</span>
+            <span class="stack-tag">Supabase</span>
+            <span class="stack-tag">REST API</span>
+          </div>
+        </div>
+        <div class="project-meta">
+          <div class="project-type">Mobile</div>
+          <div class="project-year">2025</div>
+        </div>
+      </div>
+
+      <!-- 02 Phoenix Petroleum -->
+      <div class="project-item reveal">
+        <div>
+          <div class="project-num">02</div>
+          <div class="project-name">Phoenix Petroleum</div>
+
+          <div class="proj-screens">
+            <div class="phoenix-screen">
+              <img data-img="phoenix" alt="Phoenix Petroleum — Site web" loading="lazy">
+            </div>
+          </div>
+
+          <p class="project-desc">
+            Site vitrine et commercial pour une entreprise de transport pétrolier.
+            Développé en freelance, il couvre la présentation des services, un formulaire de devis et un espace pro.
+            J'ai pris en charge la conception et l'intégration complète.
+          </p>
+          <p class="project-learnings">
+            Travailler directement avec un client non-tech m'a forcé à clarifier les besoins et à documenter mes choix.
+            J'ai aussi géré les allers-retours sur le design, ce qui n'est pas pareil que coder pour soi.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">HTML / CSS</span>
+          </div>
+        </div>
+        <div class="project-meta">
+          <div class="project-type">Web · Freelance</div>
+          <div class="project-year">2025</div>
+        </div>
+      </div>
+
+      <!-- 03 Nuit de l'Info -->
+      <div class="project-item reveal">
+        <div>
+          <div class="project-num">03</div>
+          <div class="project-name">Nuit de l'Info 2025 — RebootWorld</div>
+
+          <div class="proj-screens nuit-screens">
+            <div class="screen-frame screen-frame--main">
+              <img data-img="nuit1" alt="RebootWorld — Landing" loading="lazy">
+            </div>
+            <div class="screen-frame screen-frame--small">
+              <img data-img="nuit2" alt="RebootBot — Chatbot" loading="lazy">
+            </div>
+          </div>
+
+          <p class="project-desc">
+            Défi 24h en équipe : construire une application web sur la transition numérique éthique.
+            J'ai coordonné le frontend et l'intégration avec le backend.
+            Le projet incluait un chatbot IA (RebootBot) et un calculateur d'empreinte numérique.
+          </p>
+          <p class="project-learnings">
+            Travailler avec une contrainte de temps aussi courte force à prioriser l'essentiel.
+            J'ai appris à prendre des décisions d'architecture rapidement et à garder le code lisible malgré la pression.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">Node.js</span>
+          </div>
+        </div>
+        <div class="project-meta">
+          <div class="project-type">Web · Chef de projet</div>
+          <div class="project-year">2025</div>
+        </div>
+      </div>
+
+      <!-- 04 EventsGuard -->
+      <div class="project-item reveal">
+        <div>
+          <div class="project-num">04</div>
+          <div class="project-name">EventsGuard</div>
+
+          <p class="project-desc">
+            Plateforme web de gestion d'événements développée en full-stack : listes dynamiques, formulaires, recherche, tri et simulation d'achat.
+            Un projet qui m'a permis de maîtriser PHP côté serveur.
+          </p>
+          <p class="project-learnings">
+            C'est en construisant le système de filtres et de tri que j'ai vraiment compris les jointures SQL.
+            J'aurais fait différemment certains choix de structure de base de données, mais ça fait partie de l'apprentissage.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">PHP</span>
+            <span class="stack-tag">MySQL</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">HTML / CSS</span>
+          </div>
+        </div>
+        <div class="project-meta">
+          <div class="project-type">Web · Full-stack</div>
+          <div class="project-year">2024</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ── EXPERIENCE ────────────────────────────────────────── -->
+<div class="container">
+  <section id="experience">
+    <p class="sec-label">Expérience</p>
+    <div class="exp-list">
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Sept. 2025 – aujourd'hui</div>
+        <div>
+          <div class="exp-title">Développeur freelance</div>
+          <div class="exp-company">KMG — Douala, Cameroun</div>
+          <ul class="exp-tasks">
+            <li>Développement d'interfaces web responsives pour des clients variés</li>
+            <li>Conception et livraison d'outils métier en React et JavaScript</li>
+            <li>Utilisation d'outils IA (Copilot, APIs) pour aller plus vite sur les tâches répétitives</li>
+            <li>Gestion autonome des projets : devis, délais, communication client</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Juin – Août 2025</div>
+        <div>
+          <div class="exp-title">Stage développeur web</div>
+          <div class="exp-company">PIASOFT SARL — Yaoundé, Cameroun</div>
+          <ul class="exp-tasks">
+            <li>Développement frontend en HTML, CSS, JavaScript et jQuery</li>
+            <li>Intégration des vues avec un backend PHP existant</li>
+            <li>Mise en place de composants réutilisables et corrections de bugs</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-date">Juin – Août 2024</div>
+        <div>
+          <div class="exp-title">Stage bases de données</div>
+          <div class="exp-company">Echo Security Events — Douala, Cameroun</div>
+          <ul class="exp-tasks">
+            <li>Modélisation des données et rédaction de la documentation fonctionnelle</li>
+            <li>Analyse des besoins et formalisation des cas d'utilisation</li>
+            <li>Requêtes MySQL, procédures stockées</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Education -->
+    <div style="margin-top: 4rem;">
+      <p class="sec-label">Formation</p>
+      <div class="edu-grid">
+        <div class="edu-item reveal">
+          <div class="edu-degree">Ingénieur Informatique — Bac+5</div>
+          <div class="edu-school">3iL Ingénieurs, Limoges</div>
+          <div class="edu-year">2024 → 2027</div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-degree">Classes Préparatoires Intégrées</div>
+          <div class="edu-school">3iL / IUC</div>
+          <div class="edu-year">2023 → 2025</div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-degree">Baccalauréat Scientifique</div>
+          <div class="edu-school">Douala, Cameroun</div>
+          <div class="edu-year">Obtenu</div>
+        </div>
+      </div>
+
+      <div class="alternance-notice reveal">
+        <div>
+          <div class="alt-label">Recherche active</div>
+          <div class="alt-text">
+            Contrat d'apprentissage Bac+5 — 24 mois dès le 31 août 2026.<br>
+            Rythme : 6 semaines entreprise / 6 semaines école.
+          </div>
+        </div>
+        <div class="alt-badge">Disponible août 2026</div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+<!-- ── CONTACT ───────────────────────────────────────────── -->
+<div class="container">
+  <section id="contact">
+    <div class="contact-layout">
+
+      <div class="reveal">
+        <h2 class="contact-title">On travaille<br>ensemble&nbsp;?</h2>
+        <p class="contact-body">
+          Je suis disponible pour une alternance de 24 mois à partir d'août 2026,
+          de préférence sur un poste frontend, mobile ou fullstack dans une équipe
+          qui fait de vraies choses.
+        </p>
+      </div>
+
+      <div class="contact-info reveal">
+        <a class="contact-row" href="mailto:kenmegna@3il.fr">
+          <span class="contact-key">Email</span>
+          <span class="contact-val">kenmegna@3il.fr</span>
+        </a>
+        <a class="contact-row" href="tel:0753490351">
+          <span class="contact-key">Téléphone</span>
+          <span class="contact-val">07 53 49 03 51</span>
+        </a>
+        <a class="contact-row" href="https://linkedin.com/in/andy-kenmegne-899923340" target="_blank" rel="noopener">
+          <span class="contact-key">LinkedIn</span>
+          <span class="contact-val">andy-kenmegne-899923340</span>
+        </a>
+        <div class="contact-row">
+          <span class="contact-key">Localisation</span>
+          <span class="contact-val">Limoges, France</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ── FOOTER ────────────────────────────────────────────── -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-l">Andy Kenmegne — Développeur</span>
+    <span class="footer-r">Limoges · 2026</span>
+  </div>
+</footer>
+
+<!-- Scripts : images d'abord, puis la logique principale -->
+<script src="images.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
